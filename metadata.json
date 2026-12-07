@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Id": "windowscancover",
+        "Name": "Windows Can Cover",
+        "Description": "Lets windows cover panels set to 'Windows Go Below'; touch the screen edge to bring the panel forward",
+        "Icon": "preferences-system-windows",
+        "Version": "1.0",
+        "License": "GPL-2.0-or-later",
+        "EnabledByDefault": false
+    },
+    "X-Plasma-API": "declarativescript",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted"
+}

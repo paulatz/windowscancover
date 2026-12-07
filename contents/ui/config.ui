@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+<class>Config</class>
+<widget class="QWidget" name="Config">
+<layout class="QVBoxLayout">
+<item><widget class="QCheckBox" name="kcfg_panelAtBottom"><property name="text"><string>Panel at the bottom (every window covers it)</string></property></widget></item>
+<item><widget class="QLabel"><property name="text"><string>Apply to panels on these screen edges (untick edges with auto-hide or dodge panels):</string></property></widget></item>
+<item><widget class="QCheckBox" name="kcfg_manageTop"><property name="text"><string>Top</string></property></widget></item>
+<item><widget class="QCheckBox" name="kcfg_manageBottom"><property name="text"><string>Bottom</string></property></widget></item>
+<item><widget class="QCheckBox" name="kcfg_manageLeft"><property name="text"><string>Left</string></property></widget></item>
+<item><widget class="QCheckBox" name="kcfg_manageRight"><property name="text"><string>Right</string></property></widget></item>
+<item><widget class="QLabel"><property name="text"><string>Width of the edge trigger area:</string></property></widget></item>
+<item><widget class="QSpinBox" name="kcfg_edgeSize"><property name="suffix"><string> px</string></property><property name="minimum"><number>1</number></property><property name="maximum"><number>20</number></property></widget></item>
+<item><widget class="QLabel"><property name="text"><string>Delay before the panel comes forward:</string></property></widget></item>
+<item><widget class="QSpinBox" name="kcfg_revealDelay"><property name="suffix"><string> ms</string></property><property name="minimum"><number>0</number></property><property name="maximum"><number>2000</number></property></widget></item>
+<item><widget class="QLabel"><property name="text"><string>Delay before it goes back after the pointer leaves:</string></property></widget></item>
+<item><widget class="QSpinBox" name="kcfg_hideDelay"><property name="suffix"><string> ms</string></property><property name="minimum"><number>0</number></property><property name="maximum"><number>5000</number></property></widget></item>
+<item><spacer name="s"><property name="orientation"><enum>Qt::Vertical</enum></property></spacer></item>
+</layout>
+</widget>
+</ui>
